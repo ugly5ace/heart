@@ -12,17 +12,13 @@ class Particle {
 
     constructor(targetX, targetY) {
 
-        this.x =
-            Math.random() * canvas.width;
-
-        this.y =
-            Math.random() * canvas.height;
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
 
         this.targetX = targetX;
         this.targetY = targetY;
 
-        this.speed =
-            0.012 + Math.random() * 0.01;
+        this.speed = 0.012 + Math.random() * 0.01;
     }
 
     update() {
@@ -55,7 +51,7 @@ class Particle {
         ctx.fillStyle = "#ff3355";
 
         ctx.shadowColor = "#ff3355";
-        ctx.shadowBlur = 22;
+        ctx.shadowBlur = 12;
 
         ctx.font = "8px Arial";
 
@@ -73,22 +69,19 @@ function createHeart() {
 
     particles.length = 0;
 
-    const centerX =
-        canvas.width / 2;
-
-    const centerY =
-        canvas.height / 2;
+    const centerX = canvas.width / 2;
+    const centerY = canvas.height / 2;
 
     for (
-        let layer = 0.02;
+        let layer = 0.03;
         layer <= 1;
-        layer += 0.02
+        layer += 0.03
     ) {
 
         for (
             let t = 0;
             t < Math.PI * 2;
-            t += 0.01
+            t += 0.015
         ) {
 
             const x =
@@ -175,14 +168,16 @@ document
                 )
                 .style.opacity = "1";
 
-                if(
+                if (
                     !animationStarted
-                ){
+                ) {
 
                     animationStarted =
                         true;
 
-                    animate(0);
+                    requestAnimationFrame(
+                        animate
+                    );
                 }
 
             },
