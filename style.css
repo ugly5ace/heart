@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    background:#000;
+    font-family:Arial, sans-serif;
+}
+
+#heartCanvas{
+    position:fixed;
+    top:0;
+    left:0;
+}
+
+#intro{
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    text-align:center;
+
+    z-index:10;
+
+    transition:2s ease;
+}
+
+.system{
+
+    color:#ff3355;
+
+    font-size:15px;
+
+    letter-spacing:2px;
+
+    margin-bottom:30px;
+
+    text-shadow:
+            0 0 10px #ff3355,
+            0 0 30px #ff3355;
+}
+
+#decryptBtn{
+
+    padding:15px 35px;
+
+    background:transparent;
+
+    border:1px solid #ff3355;
+
+    color:white;
+
+    cursor:pointer;
+
+    letter-spacing:2px;
+
+    transition:.4s;
+}
+
+#decryptBtn:hover{
+
+    background:#ff3355;
+
+    box-shadow:
+            0 0 20px #ff3355,
+            0 0 50px #ff3355;
+}
+
+#status{
+
+    position:fixed;
+
+    bottom:40px;
+
+    width:100%;
+
+    text-align:center;
+
+    color:#777;
+
+    letter-spacing:3px;
+
+    opacity:0;
+
+    transition:2s ease;
+
+    font-size:12px;
+}

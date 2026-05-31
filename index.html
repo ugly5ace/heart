@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">№что нажимать?
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Protocol</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div id="intro">
+
+    <div class="system">
+        [system] Decoding emotional archive...
+    </div>
+
+    <button id="decryptBtn">
+        DECRYPT MESSAGE
+    </button>
+
+</div>
+
+<canvas id="heartCanvas"></canvas>
+
+<div id="status">
+    archive successfully decrypted
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
